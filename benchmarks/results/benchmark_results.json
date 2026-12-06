@@ -1,0 +1,65 @@
+{
+  "environment": {
+    "os": "macOS-14.6.1-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "cpu_count": 8,
+    "memory_before_mb": 150.91,
+    "memory_after_mb": 173.16
+  },
+  "in_memory_evaluation_engine": {
+    "sample_size_per_workload": 1000,
+    "normal_workload": {
+      "mean_ms": 0.4545,
+      "p50_ms": 0.45,
+      "p90_ms": 0.459,
+      "p95_ms": 0.461,
+      "p99_ms": 0.469,
+      "throughput_cps": 2194.93,
+      "total_seconds": 0.456
+    },
+    "adversarial_workload": {
+      "mean_ms": 0.484,
+      "p50_ms": 0.479,
+      "p90_ms": 0.539,
+      "p95_ms": 0.548,
+      "p99_ms": 0.559,
+      "throughput_cps": 2059.75,
+      "total_seconds": 0.485
+    }
+  },
+  "end_to_end_api_sqlite": {
+    "concurrency_10": {
+      "mean_ms": 67.3517,
+      "p50_ms": 63.274,
+      "p90_ms": 89.3755,
+      "p95_ms": 91.5746,
+      "p99_ms": 93.3339,
+      "throughput_cps": 99.7,
+      "total_seconds": 0.1
+    },
+    "concurrency_50": {
+      "mean_ms": 243.0613,
+      "p50_ms": 221.3567,
+      "p90_ms": 423.8674,
+      "p95_ms": 433.0985,
+      "p99_ms": 525.07,
+      "throughput_cps": 92.74,
+      "total_seconds": 0.539
+    },
+    "concurrency_100": {
+      "mean_ms": 459.7122,
+      "p50_ms": 420.5297,
+      "p90_ms": 704.8341,
+      "p95_ms": 807.338,
+      "p99_ms": 895.4901,
+      "throughput_cps": 96.84,
+      "total_seconds": 1.033
+    }
+  },
+  "capacity_reference": {
+    "target_daily_calls": 100000,
+    "sustained_cps_required": 1.157,
+    "peak_10x_cps_required": 11.57,
+    "note": "Local benchmark uses single-process SQLite+ASGI; production 10x scale uses PostgreSQL + Redis + horizontal workers."
+  }
+}

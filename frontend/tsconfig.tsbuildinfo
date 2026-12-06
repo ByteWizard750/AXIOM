@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/uiprimitives.tsx","./src/pages/adversarialpage.tsx","./src/pages/analyticspage.tsx","./src/pages/conversationspage.tsx","./src/pages/overviewpage.tsx","./src/pages/policiespage.tsx","./src/pages/systemhealthpage.tsx","./src/services/api.ts","./src/types/index.ts"],"version":"5.7.2"}
